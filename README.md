@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Rob 👋
 
-<!--
-**Draitz/Draitz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **agentic workflows and local AI automation**, plus the games and desktop apps around them.
+My focus: AI that runs on your own machine, works offline, and turns a single prompt into a finished result.
 
-Here are some ideas to get you started:
+- 🤖 **Agentic development**: I work with AI agents (Claude Code, Codex) every day, backed by tests and CI
+- 🏠 **Local AI**: local LLMs and ComfyUI pipelines, offline first, no data leaving the machine
+- ⚙️ **Automation**: multi-step pipelines from prompt → image → layers → 3D model
+- 🎮 **Game development** with Godot, Unity and Blender
+- 🖥️ **Desktop apps** with TypeScript, React, Tauri and Rust
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+### 🧠 [Local Asset Forge](https://github.com/Draitz/local-asset-forge)
+A fully local pipeline that turns a text request into game-ready 2D assets and optionally a 3D model.
+A local vision LLM routes each request to a skill and model, ComfyUI renders it, and automated technical and semantic QC decides PASS / REVIEW / FAIL before a human approves anything. 22k lines of Python, 369 offline tests, and an honest write-up of what worked and what didn't.
+
+`Local LLM` · `ComfyUI API` · `Python` · `Automation` · `QC`
+
+### 🎛️ [Local AI Studio](https://github.com/Draitz/local-ai-studio)
+The local web app that ties it together: start and stop ComfyUI and Ollama safely, refine ideas with a local LLM prompt coach, and open the right workflow in one click.
+
+<img src="https://raw.githubusercontent.com/Draitz/local-ai-studio/main/docs/screenshot.png" width="70%">
+
+`Flask` · `JavaScript` · `Ollama` · `PowerShell`
+
+### ⚔️ Fracturebound *(showcase repository in preparation)*
+A stylized 3D action roguelite: random room maps, relics with synergies, weapon evolution, boss fights.
+About 16,500 lines of GDScript with automated logic checks and a performance benchmark.
+
+<img src="assets/fracturebound/combat.jpg" width="49%"> <img src="assets/fracturebound/endboss.jpg" width="49%">
+
+`Godot 4` · `GDScript` · `Blender`
+
+### 🍏 [Magic Apple](https://github.com/Draitz/MagicApple-NeoForge)
+A Minecraft mod with 20 magical apples, a custom flight effect, chaos effects and data-driven loot tables.
+
+<img src="assets/magicapple/apples.png" width="70%">
+
+`Java` · `NeoForge` · `Gradle` · `GitHub Actions`
+
+### 🔒 Promptwerkstatt *(company project, not public)*
+A local prompt coach for a company: it guides employees to better prompts and automatically pseudonymizes names,
+phone numbers and e-mail addresses before anything goes to an AI. Runs fully in the browser, 2,900+ automated tests.
+
+`TypeScript` · `Vite` · `Privacy`
+
+### 🎨 My Coloring Chronicles *(in progress, for my company heartcarry)*
+A local-first desktop app for coloring books, art supplies, swatches and palettes.
+
+`Tauri` · `React` · `Rust`
+
+## Tech stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-222222)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)

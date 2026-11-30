@@ -24,7 +24,7 @@ The local web app that ties it together: start and stop ComfyUI and Ollama safel
 
 `Flask` · `JavaScript` · `Ollama` · `PowerShell`
 
-### ⚔️ Fracturebound *(showcase repository in preparation)*
+### ⚔️ [Fracturebound](https://github.com/Draitz/Fracturebound)
 A stylized 3D action roguelite: random room maps, relics with synergies, weapon evolution, boss fights.
 About 16,500 lines of GDScript with automated logic checks and a performance benchmark.
 

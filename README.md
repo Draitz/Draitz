@@ -45,7 +45,7 @@ phone numbers and e-mail addresses before anything goes to an AI. Runs fully in 
 
 `TypeScript` · `Vite` · `Privacy`
 
-### ❤️ [HeartCarry](https://github.com/HeartCarryHC) *(my small software company, products in development)*
+### ❤️ [HeartCarry](https://github.com/HeartCarryHC) *(my one-person studio, products in development)*
 Local-first desktop apps for creative hobbies and everyday planning, built with AI coding agents.
 First product: **My Coloring Chronicles**, a calm studio journal for people who color by hand.
 

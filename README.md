@@ -24,7 +24,7 @@ The local web app that ties it together: start and stop ComfyUI and Ollama safel
 
 `Flask` · `JavaScript` · `Ollama` · `PowerShell`
 
-### ⚔️ Fracturebound *(in development)*
+### ⚔️ [Fracturebound](https://github.com/Draitz/Fracturebound) *(in development)*
 A fast-paced 2D pixel-art horde roguelite: one knight against hundreds of enemies, auto attacks, XP drops and level-ups,
 fracture-bound weapons that evolve, relics with synergies and random crypt floors.
 Rebuilt from my earlier 3D prototype in a clean 320×180 pixel style with its own 32-colour palette.

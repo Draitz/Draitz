@@ -24,13 +24,14 @@ The local web app that ties it together: start and stop ComfyUI and Ollama safel
 
 `Flask` · `JavaScript` · `Ollama` · `PowerShell`
 
-### ⚔️ [Fracturebound](https://github.com/Draitz/Fracturebound)
-A stylized 3D action roguelite: random room maps, relics with synergies, weapon evolution, boss fights.
-About 16,500 lines of GDScript with automated logic checks and a performance benchmark.
+### ⚔️ Fracturebound *(in development)*
+A fast-paced 2D pixel-art horde roguelite: one knight against hundreds of enemies, auto attacks, XP drops and level-ups,
+fracture-bound weapons that evolve, relics with synergies and random crypt floors.
+Rebuilt from my earlier 3D prototype in a clean 320×180 pixel style with its own 32-colour palette.
 
-<img src="assets/fracturebound/combat.jpg" width="49%"> <img src="assets/fracturebound/endboss.jpg" width="49%">
+<img src="assets/fracturebound/crypt_hall.png" width="49%"> <img src="assets/fracturebound/horde.png" width="49%">
 
-`Godot 4` · `GDScript` · `Blender`
+`Godot 4` · `GDScript` · `Pixel art` · `Aseprite`
 
 ### 🍏 [Magic Apple](https://github.com/Draitz/MagicApple-NeoForge)
 A Minecraft mod with 20 magical apples, a custom flight effect, chaos effects and data-driven loot tables.

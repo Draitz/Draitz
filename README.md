@@ -26,11 +26,11 @@ A small local web app to start and stop ComfyUI and Ollama safely, sharpen ideas
 `Python` · `Flask` · `JavaScript`
 
 ### ⚔️ Fracturebound *(in development)*
-A 2D pixel-art horde roguelite in Godot: a knight or a mage against waves of crypt monsters, across three floors of connected rooms.
-Every combat room has its own objective (wipe them out, survive, seal the rifts, hunt a fleeing elite), weapons level up from their own kills and branch into evolution trees, and the Knochenkönig waits at the end of each floor.
+A 2D pixel-art horde roguelite in Godot: a knight or a mage against waves of crypt monsters, floor after floor of connected rooms.
+Every combat room has its own objective, like defending a seal stone or surviving a wave, weapons level up from their own kills and branch into evolution trees, and at the very bottom waits a final boss that tears reality apart.
 It started as a 3D prototype and was rebuilt in pixel art. The source is private for now.
 
-<img src="assets/fracturebound/horde_wave.png" width="49%"> <img src="assets/fracturebound/survive.png" width="49%">
+<img src="assets/fracturebound/krypta.png" width="49%"> <img src="assets/fracturebound/endboss.png" width="49%">
 
 `Godot 4` · `GDScript` · `Pixel art`
 

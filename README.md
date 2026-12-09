@@ -1,67 +1,66 @@
 # Hi, I'm Rob 👋
 
-I build **agentic workflows and local AI automation**, plus the games and desktop apps around them.
-My focus: AI that runs on your own machine, works offline, and turns a single prompt into a finished result.
+I like building things that run on my own computer: small tools, games, Minecraft mods and pipelines around local AI.
+Most of my projects are built together with AI coding agents like Claude Code. I set the goals, design how things fit together, write the requirements and tests, and review every change.
 
-- 🤖 **Agentic development**: I work with AI agents (Claude Code, Codex) every day, backed by tests and CI
-- 🏠 **Local AI**: local LLMs and ComfyUI pipelines, offline first, no data leaving the machine
-- ⚙️ **Automation**: multi-step pipelines from prompt → image → layers → 3D model
-- 🎮 **Game development** with Godot, Unity and Blender
-- 🖥️ **Desktop apps** with TypeScript, React, Tauri and Rust
+- 🤖 **Working with AI agents:** clear specs, small steps, tests for every requirement
+- 🏠 **Local AI:** local LLMs and ComfyUI, offline, no data leaving the machine
+- 🎮 **Games and mods:** Godot for games, NeoForge for Minecraft
+- ❤️ **[HeartCarry](https://github.com/HeartCarryHC):** my one-person studio for mods and small desktop apps
 
-## Featured projects
+## Projects
 
 ### 🧠 [Local Asset Forge](https://github.com/Draitz/local-asset-forge)
-A fully local pipeline that turns a text request into game-ready 2D assets and optionally a 3D model.
-A local vision LLM routes each request to a skill and model, ComfyUI renders it, and automated technical and semantic QC decides PASS / REVIEW / FAIL before a human approves anything. 22k lines of Python, 369 offline tests, and an honest write-up of what worked and what didn't.
+A local pipeline that turns a text request into 2D game assets and optionally a 3D model.
+A local vision LLM picks the right workflow, ComfyUI renders it, and automatic checks sort every result into PASS, REVIEW or FAIL before I look at it.
+The README has an honest section on what worked and what didn't.
 
-`Local LLM` · `ComfyUI API` · `Python` · `Automation` · `QC`
+`Python` · `ComfyUI API` · `Ollama`
 
 ### 🎛️ [Local AI Studio](https://github.com/Draitz/local-ai-studio)
-The local web app that ties it together: start and stop ComfyUI and Ollama safely, refine ideas with a local LLM prompt coach, and open the right workflow in one click.
+A small local web app to start and stop ComfyUI and Ollama safely, sharpen ideas with a local prompt coach, and open the right workflow in one click.
 
 <img src="https://raw.githubusercontent.com/Draitz/local-ai-studio/main/docs/screenshot.png" width="70%">
 
-`Flask` · `JavaScript` · `Ollama` · `PowerShell`
+`Python` · `Flask` · `JavaScript`
 
 ### ⚔️ Fracturebound *(in development)*
-A fast-paced 2D pixel-art horde roguelite: one knight against hundreds of enemies, auto attacks, XP drops and level-ups,
-fracture-bound weapons that evolve, relics with synergies and random crypt floors.
-Rebuilt from my earlier 3D prototype in a clean pixel style with its own 32-colour palette.
-The source code is private; a showcase will follow.
+A 2D pixel-art horde roguelite in Godot: a knight or a mage against waves of crypt monsters, across three floors of connected rooms.
+Every combat room has its own objective (wipe them out, survive, seal the rifts, hunt a fleeing elite), weapons level up from their own kills and branch into evolution trees, and the Knochenkönig waits at the end of each floor.
+It started as a 3D prototype and was rebuilt in pixel art. The source is private for now.
 
-<img src="assets/fracturebound/crypt_hall.png" width="49%"> <img src="assets/fracturebound/horde.png" width="49%">
+<img src="assets/fracturebound/horde_wave.png" width="49%"> <img src="assets/fracturebound/survive.png" width="49%">
 
-`Godot 4` · `GDScript` · `Pixel art` · `Aseprite`
+`Godot 4` · `GDScript` · `Pixel art`
 
 ### 🍏 [Magic Apple](https://github.com/Draitz/MagicApple-NeoForge)
-A Minecraft mod with 20 magical apples, a custom flight effect, chaos effects and data-driven loot tables.
+My first Minecraft mod: 20 magical apples with their own effects, including a custom flight effect and some chaos.
 
 <img src="assets/magicapple/apples.png" width="70%">
 
-`Java` · `NeoForge` · `Gradle` · `GitHub Actions`
+`Java` · `NeoForge` · `Gradle`
 
-### 🔒 Promptwerkstatt *(company project, not public)*
-A local prompt coach for a company: it guides employees to better prompts and automatically pseudonymizes names,
-phone numbers and e-mail addresses before anything goes to an AI. Runs fully in the browser, 2,900+ automated tests.
+### 🔒 Promptwerkstatt *(work project, not public)*
+A prompt coach that runs in the browser. It helps colleagues write better prompts and replaces names, phone numbers and e-mail addresses with placeholders before anything goes to an AI.
 
-`TypeScript` · `Vite` · `Privacy`
+`TypeScript` · `Vite`
 
-### ❤️ [HeartCarry](https://github.com/HeartCarryHC) *(my one-person studio, products in development)*
-Local-first desktop apps for creative hobbies and everyday planning, built with AI coding agents.
-First product: **My Coloring Chronicles**, a calm studio journal for people who color by hand.
+## From HeartCarry
 
-`Electron` · `React` · `TypeScript`
+<img src="assets/heartcarry/trains-icon.png" width="80" align="left">
 
-## Tech stack
+**🚂 HeartCarry Trains** · *released*<br>
+Drivable steam and express trains for vanilla Minecraft rails, with autopilot, stations, signals and freight ramps.<br>
+[Modrinth](https://modrinth.com/mod/heartcarry-trains) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/heartcarry-trains)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?logo=tauri&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?logo=blender&logoColor=white)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-222222)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+<br clear="left">
+
+<img src="assets/heartcarry/trains-bridge.jpg" width="70%">
+
+Also in the works at HeartCarry: **My Coloring Chronicles**, a desktop journal for people who color by hand, and **Parallio**, a planner where tasks get overlapping time windows instead of fixed slots. Both are Electron apps written in TypeScript and React.
+
+## Tools I work with
+
+Python · TypeScript · React · Electron · Godot / GDScript · Java (NeoForge) · Blender · ComfyUI · Ollama · Git · Linux
+
+Not all of these at expert level. I pick what the project needs and learn as I go.

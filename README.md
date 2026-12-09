@@ -1,6 +1,7 @@
 # Hi, I'm Rob 👋
 
-I'm a software developer about to complete my retraining as a *Fachinformatiker für Anwendungsentwicklung* (IHK, Germany).I like building things that run on my own computer: small tools, games, Minecraft mods and pipelines around local AI.
+I'm a software developer about to complete my retraining as a *Fachinformatiker für Anwendungsentwicklung* (IHK, Germany).
+I like building things that run on my own computer: small tools, games, Minecraft mods and pipelines around local AI.
 Most of my projects are built together with AI coding agents like Claude Code. I set the goals, design how things fit together, write the requirements and tests, and review every change.
 
 - 🤖 **Working with AI agents:** clear specs, small steps, tests for every requirement
